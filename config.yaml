@@ -1,0 +1,19 @@
+block:
+  addblock:
+    input: 10
+    output: 10
+
+scale:
+  scale:
+    rom_t: 10
+    mran_atom: 12
+    mrna_velocity: 13
+
+connect:
+  entropy: 10
+  gastroy: 12
+  mrna_velocity: 13
+  dis: ""
+
+
+
